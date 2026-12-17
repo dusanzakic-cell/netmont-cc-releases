@@ -1,0 +1,12 @@
+{
+    "version":  "1.2.0",
+    "apk":  "https://github.com/dusanzakic-cell/netmont-cc-releases/releases/download/app-v1.2.0/Netmont-1.2.0.apk",
+    "sha256":  "b410dfe2d8cd09f266889d51638bdffb6682828ed79089b012f627b8c51989be",
+    "ios":  "",
+    "notes":  {
+                  "sr":  "- Ažuriranja: aplikacija sada javlja nove verzije i sama ih instalira.\n- Srpski jezik.\n- Prijava otključavanjem telefona (PIN, šablon ili lozinka).\n- Kalendari: samo vaš i oni koji su podijeljeni s vama.",
+                  "en":  "- Updates: the app now tells you about new versions and installs them for you.\n- Serbian language.\n- Sign in with the phone lock (PIN, pattern or password).\n- Calendars: only your own and the ones shared with you.",
+                  "de":  "- Updates: die App meldet neue Versionen und installiert sie für Sie.\n- Serbische Sprache.\n- Anmeldung mit der Handy-Sperre (PIN, Muster oder Passwort).\n- Kalender: nur Ihr eigener und die mit Ihnen geteilten."
+              },
+    "built":  "2026-12-17T10:37:06Z"
+}

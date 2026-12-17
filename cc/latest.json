@@ -1,0 +1,11 @@
+{
+    "version":  "1.4.0",
+    "url":  "https://github.com/dusanzakic-cell/netmont-cc-releases/releases/download/cc-v1.4.0/NETMONT-Setup-1.4.0.exe",
+    "sha256":  "a1d315dadb9e6d2c9d2f20e187b4c6b471d6c049a99c3e5f0c3d9bf44e0b430b",
+    "notes":  {
+                  "sr":  "- Ažuriranja: Netmont CC sada javlja nove verzije i sam ih instalira.\n- Projekti: naručilac po projektu ({{contractor}} u šablonima e-pošte).\n- Šabloni e-pošte: prikazani po projektu.\n- Kalendar: kalendar jednog tehničara može se podijeliti s drugim tehničarem (mobilna aplikacija), po projektu.\n- Ispravka odjave počinje od trenutnog vremena.\n- Dnevnik promjena: promjene koje je baza odbila sada se bilježe.",
+                  "en":  "- Updates: Netmont CC now tells you about new versions and installs them for you.\n- Projects: contractor per project ({{contractor}} in email templates).\n- Email templates: shown per project.\n- Calendar: share a technician\u0027s calendar with another technician (phone app), per project.\n- Clock-out correction starts at the current time.\n- Audit log: changes the database refused are now logged.",
+                  "de":  "- Updates: Netmont CC meldet neue Versionen und installiert sie für Sie.\n- Projekte: Auftraggeber pro Projekt ({{contractor}} in E-Mail-Vorlagen).\n- E-Mail-Vorlagen: nach Projekt angezeigt.\n- Kalender: den Kalender eines Technikers mit einem anderen Techniker teilen (Handy-App), pro Projekt.\n- Ausstempel-Korrektur beginnt bei der aktuellen Uhrzeit.\n- Protokoll: Änderungen, die die Datenbank abgelehnt hat, werden jetzt protokolliert."
+              },
+    "built":  "2026-12-17T11:11:12Z"
+}
