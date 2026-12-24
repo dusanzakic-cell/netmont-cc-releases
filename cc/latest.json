@@ -1,11 +1,11 @@
 {
-    "version":  "1.5.0",
-    "url":  "https://github.com/dusanzakic-cell/netmont-cc-releases/releases/download/cc-v1.5.0/NETMONT-Setup-1.5.0.exe",
-    "sha256":  "aebf53a800f344dc50f735431a2fcb2b32708032b6543cdc569be131c28d023e",
+    "version":  "1.5.1",
+    "url":  "https://github.com/dusanzakic-cell/netmont-cc-releases/releases/download/cc-v1.5.1/NETMONT-Setup-1.5.1.exe",
+    "sha256":  "e7b2730fb1d2fb31fe359321d64ab1673f2d29606ab664cab50c7ba7c9c11974",
     "notes":  {
                   "sr":  "- Kancelarijski telefon: pozivi i SMS klijentima iz CC-a, prozor dolaznog poziva sa imenom klijenta, evidencija poziva (Evidencije \u003e Pozivi i SMS), automatski Bez odgovora +1 za neodgovorene pozive.\n- Bočna traka: Dnevnik promjena je sada pod Evidencije.",
                   "en":  "- Office phone line: call and send SMS to clients from CC, incoming-call window with the client\u0027s name, call log (Logs \u003e Calls \u0026 SMS), automatic No Answer +1 for unanswered calls.\n- Sidebar: Audit Log is now under Logs.",
                   "de":  "- Bürotelefon: Kunden aus CC anrufen und SMS senden, Fenster für eingehende Anrufe mit dem Kundennamen, Anrufprotokoll (Protokolle \u003e Anrufe \u0026 SMS), automatisch Keine Antwort +1 bei unbeantworteten Anrufen.\n- Seitenleiste: Das Protokoll ist jetzt unter Protokolle."
               },
-    "built":  "2026-12-24T09:32:38Z"
+    "built":  "2026-12-24T12:09:17Z"
 }
